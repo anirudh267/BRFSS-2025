@@ -7,6 +7,7 @@ Python workflows for building a BRFSS analytical cohort, comparing depression-cl
 ```text
 BRFSS 2025/
 ├── BRFSS2025_AllStates_Analytical_File.xlsx
+├── BRFSS2025_AllStates_Descriptives (3).xlsx
 ├── README.md
 ├── BRFSS Cohort Builder/
 │   ├── brfss_baseline.py
@@ -26,7 +27,7 @@ BRFSS 2025/
 
 `brfss_common.py` provides shared data cleaning, one-hot encoding, and the analytical-workbook path used by the modeling scripts.
 
-The intended GitHub contents are these four folders, the analytical workbook, and this README. Locally generated workbooks, plots, maps, and Excel lock files are not required to run the project.
+The intended GitHub contents are these four folders, both input workbooks, and this README. Locally generated workbooks, plots, maps, Python bytecode, and Excel lock files are not required to run the project.
 
 ## Input data
 
@@ -38,7 +39,7 @@ BRFSS2025_AllStates_Analytical_File.xlsx
 
 The workbook must contain an `Analytical_Data` worksheet. Commit `BRFSS2025_AllStates_Analytical_File.xlsx` at the project root so the modeling scripts can find it. The helper resolves its location relative to the project, rather than a user-specific absolute path. Before publishing, verify that the workbook contains no direct identifiers and that you are permitted to redistribute it.
 
-The GIS script uses a separate state-level descriptive workbook named `BRFSS2025_AllStates_Descriptives (3).xlsx` in the project root and expects a `Dep_State_Weighted` worksheet. This workbook is separate from the analytical file and must also be present to run the GIS script. Its PNG export may also require Google Chrome in addition to Plotly and Kaleido.
+The GIS script uses the state-level descriptive workbook `BRFSS2025_AllStates_Descriptives (3).xlsx` in the project root and expects a `Dep_State_Weighted` worksheet. This workbook is included as a separate project input. Its PNG export may also require Google Chrome in addition to Plotly and Kaleido.
 
 Do not commit Excel lock files (filenames beginning with `~$`). Generated outputs are optional and can be omitted unless you want to publish them.
 

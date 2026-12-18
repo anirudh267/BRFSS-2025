@@ -19,4 +19,7 @@
 /GradientBoosting_SHAP_Bar.png
 /GradientBoosting_SHAP_Beeswarm.png
 /GradientBoosting_SHAP_Importance.xlsx
-/~$BRFSS2025_AllStates_Analytical_File.xlsx
+~$*.xlsx
+__pycache__/
+*.py[cod]
+.venv/
