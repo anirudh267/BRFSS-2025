@@ -93,7 +93,7 @@ python ".\Miscellaneous\gismap_depression.py"
 The class-balance workflows use the same five-fold stratified cross-validation settings and are intended to compare:
 
 - Class weighting
-- SMOTENC oversampling
+- SMOTENC
 - Random oversampling
 
 Run the preceding cohort analyses first because later scripts may read their Excel results when assembling comparisons. Each script prints its output locations when it completes.
